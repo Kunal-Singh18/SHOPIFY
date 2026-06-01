@@ -44,7 +44,7 @@ A full-stack Inventory Management application built using **React**, **FastAPI**
 
 ### Frontend
 
-<YOUR_FRONTEND_URL>
+https://shopify-xi-three.vercel.app/
 
 ### Backend API Documentation
 
